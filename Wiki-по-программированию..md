@@ -1,3 +1,3 @@
 Wiki по программированию.
 
-Git
+[Git](https://github.com/PSalador/uslugi/wiki/Git)
